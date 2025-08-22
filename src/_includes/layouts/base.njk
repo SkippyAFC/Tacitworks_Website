@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if title %}{{ title }} — {% endif %}{{ site.siteTitle }}</title>
+  <meta name="description" content="{{ site.tagline }}">
+  <style>
+    :root {
+      /* Brand */
+      --color-primary: {{ site.colors.primary }};
+      --color-accent:  {{ site.colors.accent }};
+      --color-bg:      {{ site.colors.bg }};
+      --color-text:    {{ site.colors.text }};
+      --hairline:      {{ site.borders.hairline }};
+
+      /* Typography scale (Minor Third, fluid) */
+      --step--1: {{ site.typography.steps["step--1"] | safe }};
+      --step-0:  {{ site.typography.steps["step-0"]  | safe }};
+      --step-1:  {{ site.typography.steps["step-1"]  | safe }};
+      --step-2:  {{ site.typography.steps["step-2"]  | safe }};
+      --step-3:  {{ site.typography.steps["step-3"]  | safe }};
+      --step-4:  {{ site.typography.steps["step-4"]  | safe }};
+      --lh-body:    {{ site.typography.lineHeights.body }};
+      --lh-display: {{ site.typography.lineHeights.display }};
+      --font-family: {{ site.font.stack | safe }};
+
+      /* Spacing (8px system) */
+      --space-1: {{ site.spacing["space-1"] }};
+      --space-2: {{ site.spacing["space-2"] }};
+      --space-3: {{ site.spacing["space-3"] }};
+      --space-4: {{ site.spacing["space-4"] }};
+      --space-6: {{ site.spacing["space-6"] }};
+      --space-8: {{ site.spacing["space-8"] }};
+      --space-12: {{ site.spacing["space-12"] }};
+
+      /* Layout */
+      --container-max: {{ site.layout.containerMax }};
+      --section-space: {{ site.layout.sectionSpace | safe }};
+
+      /* Radius */
+      --radius-1: {{ site.radius["radius-1"] }};
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="/">{{ site.siteTitle }}</a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          {% for item in site.nav %}
+          <li><a href="{{ item.url | url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Tacitworks</small>
+    </div>
+  </footer>
+</body>
+</html>

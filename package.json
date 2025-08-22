@@ -1,0 +1,17 @@
+{
+  "name": "tacitworks-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tacitworks website built with Eleventy",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "clean": "rm -rf _site"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

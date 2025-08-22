@@ -1,0 +1,63 @@
+{
+  "siteTitle": "Tacitworks",
+  "tagline": "Research‑backed tools for better thinking, deeper learning, and intentional growth.",
+  "colors": {
+    "primary": "#0A84FF",
+    "accent": "#FF6B6B",
+    "bg": "#FFFFFF",
+    "text": "#0B0B0C",
+    "surface": "#FFFFFF",
+    "surfaceHover": "#F7F8FA"
+  },
+  "borders": {
+    "hairline": "rgba(15,23,42,0.10)"
+  },
+  "font": {
+    "stack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif"
+  },
+  "typography": {
+    "lineHeights": {
+      "body": "1.55",
+      "display": "1.15"
+    },
+    "steps": {
+      "step--1": "clamp(13px, 0.4vw + 11px, 14px)",
+      "step-0":  "clamp(16px, 0.6vw + 14px, 18px)",
+      "step-1":  "clamp(20px, 1vw + 14px, 24px)",
+      "step-2":  "clamp(26px, 1.8vw + 16px, 32px)",
+      "step-3":  "clamp(33px, 3vw + 18px, 44px)",
+      "step-4":  "clamp(42px, 4.5vw + 20px, 56px)"
+    }
+  },
+  "spacing": {
+    "space-1": "8px",
+    "space-2": "16px",
+    "space-3": "24px",
+    "space-4": "32px",
+    "space-6": "48px",
+    "space-8": "64px",
+    "space-12": "96px"
+  },
+  "radius": {
+    "radius-1": "8px"
+  },
+  "layout": {
+    "containerMax": "72ch",
+    "sectionSpace": "clamp(48px, 8vw, 128px)"
+  },
+  "shadows": {
+    "low": "0 1px 2px rgba(15,23,42,0.06)",
+    "medium": "0 6px 18px rgba(15,23,42,0.10)",
+    "inset": "inset 0 1px 2px rgba(15,23,42,0.06), inset 0 -1px 2px rgba(255,255,255,0.6)"
+  },
+  "hero": {
+    "image": "",
+    "alt": ""
+  },
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "About", "url": "/about/" },
+    { "label": "Work", "url": "/work/" },
+    { "label": "Contact", "url": "/contact/" }
+  ]
+}
